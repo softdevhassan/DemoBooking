@@ -1,0 +1,131 @@
+@import "tailwindcss";
+@import "@fontsource/lexend/400.css";
+@import "@fontsource/lexend/500.css";
+@import "@fontsource/lexend/600.css";
+@import "@fontsource/lexend/700.css";
+@import "remixicon/fonts/remixicon.css";
+@import "aos/dist/aos.css";
+
+@source "../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php";
+@source "../../storage/framework/views/*.php";
+@source "../views/**/*.blade.php";
+@source "../js/**/*.js";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@font-face {
+    font-family: "Jameel Noori Nastaleeq";
+    src: url("../fonts/noto-nastaliq-urdu-arabic-400-normal.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Jameel Noori Nastaleeq";
+    src: url("../fonts/noto-nastaliq-urdu-arabic-700-normal.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    --accent: #3b82f6;
+    --accent-400: color-mix(in oklab, var(--accent), white 20%);
+    --accent-500: var(--accent);
+    --accent-600: color-mix(in oklab, var(--accent), black 15%);
+    --accent-700: color-mix(in oklab, var(--accent), black 30%);
+    --accent-soft: color-mix(in oklab, var(--accent) 14%, transparent);
+}
+
+@theme inline {
+    --color-accent-400: var(--accent-400);
+    --color-accent-500: var(--accent-500);
+    --color-accent-600: var(--accent-600);
+    --color-accent-700: var(--accent-700);
+    --color-accent-soft: var(--accent-soft);
+    --font-sans: "Lexend", ui-sans-serif, system-ui, sans-serif;
+    --font-urdu: "Jameel Noori Nastaleeq", serif;
+}
+
+@layer base {
+    html {
+        font-family: var(--font-sans);
+    }
+
+    button,
+    [type="submit"],
+    [type="button"],
+    a.btn,
+    [role="button"] {
+        cursor: pointer;
+    }
+
+    button:disabled,
+    [disabled] {
+        cursor: not-allowed;
+    }
+
+    input,
+    select,
+    textarea {
+        accent-color: var(--accent);
+    }
+}
+
+/* Filter bars stay inside the content column at narrow widths. */
+@layer components {
+    .filter-bar {
+        min-width: 0;
+        max-width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .filter-bar > * {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .filter-bar input,
+    .filter-bar select {
+        min-width: min(12rem, 100%);
+        max-width: 100%;
+    }
+}
+
+.btn-loading {
+    position: relative;
+}
+
+.btn-loading > .btn-label {
+    visibility: hidden;
+}
+
+.btn-loading::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    width: 1rem;
+    height: 1rem;
+    border-radius: 9999px;
+    border: 2px solid currentColor;
+    border-top-color: transparent;
+    animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media print {
+    @page {
+        size: A4;
+        margin: 12mm;
+    }
+}

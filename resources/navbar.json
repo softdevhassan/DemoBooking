@@ -1,0 +1,314 @@
+[
+  {
+    "group": "Overview",
+    "items": [
+      {
+        "name": "Dashboard",
+        "slug": "dashboard",
+        "icon": "ri-dashboard-line",
+        "route": "dashboard",
+        "active": ["dashboard"]
+      }
+    ]
+  },
+  {
+    "group": "Bilties",
+    "items": [
+      {
+        "name": "All Bilties",
+        "slug": "bilties",
+        "icon": "ri-list-check",
+        "route": "bilties.index",
+        "active": ["bilties.index", "bilties.show"]
+      },
+      {
+        "name": "Auto Bilty",
+        "slug": "bilties.create",
+        "icon": "ri-robot-line",
+        "route": "bilties.create",
+        "params": { "type": "automatic" },
+        "active": ["bilties.create"]
+      },
+      {
+        "name": "Manual Bilty",
+        "slug": "bilties.create",
+        "icon": "ri-file-edit-line",
+        "route": "bilties.create",
+        "params": { "type": "manual" },
+        "active": ["bilties.create"]
+      }
+    ]
+  },
+  {
+    "group": "Dispatch",
+    "items": [
+      {
+        "name": "All Challans",
+        "slug": "challans",
+        "icon": "ri-file-transfer-line",
+        "route": "challans.index",
+        "active": ["challans.index", "challans.edit"]
+      },
+      {
+        "name": "Create Challan",
+        "slug": "challans.create",
+        "icon": "ri-file-add-line",
+        "route": "challans.create",
+        "active": ["challans.create"]
+      },
+      {
+        "name": "Reverse Challan",
+        "slug": "challans.reverse",
+        "icon": "ri-arrow-go-back-line",
+        "route": "challans.reverse",
+        "active": ["challans.reverse"]
+      },
+      {
+        "name": "Truck Dispatch",
+        "slug": "dispatches",
+        "icon": "ri-truck-line",
+        "route": "dispatches.index",
+        "active": ["dispatches.*"]
+      }
+    ]
+  },
+  {
+    "group": "Accounts & Cash",
+    "items": [
+      {
+        "name": "Chart of Accounts",
+        "slug": "accounts",
+        "icon": "ri-folder-user-line",
+        "route": "accounts.index",
+        "active": ["accounts.*"]
+      },
+      {
+        "name": "Cash Book",
+        "slug": "cashbook",
+        "icon": "ri-currency-line",
+        "route": "cashbook.index",
+        "active": ["cashbook.*"]
+      },
+      {
+        "name": "Petty Cash",
+        "slug": "pettycash",
+        "icon": "ri-hand-coin-line",
+        "route": "pettycash.index",
+        "active": ["pettycash.*"]
+      },
+      {
+        "name": "General Ledger",
+        "slug": "ledger",
+        "icon": "ri-table-2",
+        "route": "ledger.index",
+        "active": ["ledger.*"]
+      }
+    ]
+  },
+  {
+    "group": "Vouchers",
+    "items": [
+      {
+        "name": "All Vouchers",
+        "slug": "vouchers",
+        "icon": "ri-file-list-3-line",
+        "route": "vouchers.index",
+        "active": ["vouchers.index", "vouchers.show", "vouchers.edit"]
+      },
+      {
+        "name": "Journal Voucher",
+        "slug": "vouchers.create",
+        "icon": "ri-file-add-line",
+        "route": "vouchers.create",
+        "params": { "type": "JV" },
+        "active": ["vouchers.create"]
+      },
+      {
+        "name": "Credit Voucher",
+        "slug": "vouchers.create",
+        "icon": "ri-file-add-line",
+        "route": "vouchers.create",
+        "params": { "type": "CV" },
+        "active": ["vouchers.create"]
+      },
+      {
+        "name": "Debit Voucher",
+        "slug": "vouchers.create",
+        "icon": "ri-file-add-line",
+        "route": "vouchers.create",
+        "params": { "type": "DV" },
+        "active": ["vouchers.create"]
+      },
+      {
+        "name": "Print Vouchers",
+        "slug": "vouchers.print",
+        "icon": "ri-printer-line",
+        "route": "vouchers.batch-print",
+        "active": ["vouchers.batch-print"]
+      }
+    ]
+  },
+  {
+    "group": "Billing & Tax",
+    "items": [
+      {
+        "name": "Party Bills",
+        "slug": "party-bills",
+        "icon": "ri-bill-line",
+        "route": "party-bills.index",
+        "active": ["party-bills.*"]
+      },
+      {
+        "name": "Party Settlements",
+        "slug": "settlements",
+        "icon": "ri-exchange-dollar-line",
+        "route": "settlements.index",
+        "active": ["settlements.*"]
+      },
+      {
+        "name": "SRB Invoices",
+        "slug": "srb-invoices",
+        "icon": "ri-receipt-line",
+        "route": "srb-invoices.index",
+        "active": ["srb-invoices.*"]
+      }
+    ]
+  },
+  {
+    "group": "Financial Reports",
+    "items": [
+      {
+        "name": "Income Statement",
+        "slug": "reports.income-statement",
+        "icon": "ri-bar-chart-2-line",
+        "route": "reports.income-statement",
+        "active": ["reports.income-statement"]
+      },
+      {
+        "name": "Simple Trial Balance",
+        "slug": "reports.trial-balance-simple",
+        "icon": "ri-file-chart-line",
+        "route": "reports.trial-balance-simple",
+        "active": ["reports.trial-balance-simple"]
+      },
+      {
+        "name": "Comparative Trial Balance",
+        "slug": "reports.trial-balance-comparative",
+        "icon": "ri-scales-3-line",
+        "route": "reports.trial-balance-comparative",
+        "active": ["reports.trial-balance-comparative"]
+      }
+    ]
+  },
+  {
+    "group": "Bilty Reports",
+    "items": [
+      {
+        "name": "Daily Bilties",
+        "slug": "reports.daily-bilties",
+        "icon": "ri-calendar-check-line",
+        "route": "reports.daily-bilties",
+        "active": ["reports.daily-bilties"]
+      },
+      {
+        "name": "Pending Bilties",
+        "slug": "reports.pending-bilties",
+        "icon": "ri-time-line",
+        "route": "reports.pending-bilties",
+        "active": ["reports.pending-bilties"]
+      }
+    ]
+  },
+  {
+    "group": "Directory",
+    "items": [
+      {
+        "name": "Branches",
+        "slug": "branches",
+        "icon": "ri-git-branch-line",
+        "route": "branches.index",
+        "active": ["branches.*"]
+      },
+      {
+        "name": "Cities",
+        "slug": "cities",
+        "icon": "ri-building-2-line",
+        "route": "cities.index",
+        "active": ["cities.*"]
+      },
+      {
+        "name": "Senders",
+        "slug": "senders",
+        "icon": "ri-user-shared-line",
+        "route": "senders.index",
+        "active": ["senders.*"]
+      },
+      {
+        "name": "Receivers",
+        "slug": "receivers",
+        "icon": "ri-user-received-line",
+        "route": "receivers.index",
+        "active": ["receivers.*"]
+      }
+    ]
+  },
+  {
+    "group": "Cargo & Fleet",
+    "items": [
+      {
+        "name": "Items",
+        "slug": "items",
+        "icon": "ri-box-3-line",
+        "route": "items.index",
+        "active": ["items.*"]
+      },
+      {
+        "name": "Item Rates",
+        "slug": "item-rates",
+        "icon": "ri-price-tag-3-line",
+        "route": "item-rates.index",
+        "active": ["item-rates.*"]
+      },
+      {
+        "name": "Packing Units",
+        "slug": "packing-units",
+        "icon": "ri-inbox-line",
+        "route": "packing-units.index",
+        "active": ["packing-units.*"]
+      },
+      {
+        "name": "Vehicles",
+        "slug": "vehicles",
+        "icon": "ri-car-line",
+        "route": "vehicles.index",
+        "active": ["vehicles.*"]
+      }
+    ]
+  },
+  {
+    "group": "System",
+    "items": [
+      {
+        "name": "Users",
+        "slug": "users",
+        "icon": "ri-user-line",
+        "route": "users.index",
+        "active": ["users.*"]
+      },
+      {
+        "name": "Backups",
+        "slug": "backups",
+        "icon": "ri-database-2-line",
+        "route": "backups.index",
+        "active": ["backups.*"]
+      },
+      {
+        "name": "Settings",
+        "slug": "settings",
+        "icon": "ri-settings-4-line",
+        "route": "settings.index",
+        "active": ["settings.*"]
+      }
+    ]
+  }
+]
